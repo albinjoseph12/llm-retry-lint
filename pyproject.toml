@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "llm-retry-lint"
+version = "0.1.0"
+description = "Static AST linter for LLM client retry, timeout, and silent-failure anti-patterns"
+readme = "README.md"
+requires-python = ">=3.9"
+authors = [{ name = "Albin Joseph" }]
+license = { text = "MIT" }
+
+[project.scripts]
+llm-retry-lint = "llm_retry_lint:main"
