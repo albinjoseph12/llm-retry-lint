@@ -1,0 +1,172 @@
+{
+  "n_heldout_unseen": 19,
+  "apps_with_any_finding": 15,
+  "pct_flagged": 78.9,
+  "rule_apps": {
+    "LLM001": 15,
+    "LLM002": 10,
+    "LLM003": 7,
+    "LLM004": 8,
+    "LLM005": 8
+  },
+  "repos": [
+    {
+      "repo": "longsizhuo/openInvest",
+      "rules": [
+        "LLM001",
+        "LLM002",
+        "LLM003",
+        "LLM004",
+        "LLM005"
+      ],
+      "n_findings": 17
+    },
+    {
+      "repo": "JayGarland/Autoreply_Sydneybot_Reddit",
+      "rules": [],
+      "n_findings": 0
+    },
+    {
+      "repo": "Hanchenli/vllm-continuum",
+      "rules": [
+        "LLM001",
+        "LLM002",
+        "LLM003",
+        "LLM005"
+      ],
+      "n_findings": 36
+    },
+    {
+      "repo": "nbshenxm/pentest-agent",
+      "rules": [
+        "LLM001",
+        "LLM002",
+        "LLM003",
+        "LLM004",
+        "LLM005"
+      ],
+      "n_findings": 20
+    },
+    {
+      "repo": "Saguirre9911/asistente_gastos",
+      "rules": [],
+      "n_findings": 0
+    },
+    {
+      "repo": "OpenSQZ/GTPlanner",
+      "rules": [
+        "LLM001"
+      ],
+      "n_findings": 1
+    },
+    {
+      "repo": "Riley-Coyote/mnemos-mcp",
+      "rules": [
+        "LLM001"
+      ],
+      "n_findings": 1
+    },
+    {
+      "repo": "THU-SAGE/syll",
+      "rules": [
+        "LLM001",
+        "LLM002",
+        "LLM004"
+      ],
+      "n_findings": 5
+    },
+    {
+      "repo": "ServiceNow/TapeAgents",
+      "rules": [
+        "LLM001",
+        "LLM002",
+        "LLM003",
+        "LLM005"
+      ],
+      "n_findings": 7
+    },
+    {
+      "repo": "microsoft/RPG-ZeroRepo",
+      "rules": [
+        "LLM001"
+      ],
+      "n_findings": 16
+    },
+    {
+      "repo": "BerriAI/litellm",
+      "rules": [
+        "LLM001",
+        "LLM002",
+        "LLM003",
+        "LLM004",
+        "LLM005"
+      ],
+      "n_findings": 24
+    },
+    {
+      "repo": "AweAI-Team/AweAgent",
+      "rules": [
+        "LLM001",
+        "LLM002",
+        "LLM005"
+      ],
+      "n_findings": 7
+    },
+    {
+      "repo": "EtaYang10th/spark-skills",
+      "rules": [],
+      "n_findings": 0
+    },
+    {
+      "repo": "ThunderAgent-org/ThunderAgent",
+      "rules": [
+        "LLM001",
+        "LLM002",
+        "LLM003",
+        "LLM004",
+        "LLM005"
+      ],
+      "n_findings": 30
+    },
+    {
+      "repo": "bayshier/voicestudio-zh",
+      "rules": [
+        "LLM001",
+        "LLM002",
+        "LLM004",
+        "LLM005"
+      ],
+      "n_findings": 18
+    },
+    {
+      "repo": "usestrix/strix",
+      "rules": [
+        "LLM001"
+      ],
+      "n_findings": 1
+    },
+    {
+      "repo": "Tracer-Cloud/opensre",
+      "rules": [
+        "LLM001",
+        "LLM002",
+        "LLM003",
+        "LLM004"
+      ],
+      "n_findings": 17
+    },
+    {
+      "repo": "EmergenceAI/Agent-E",
+      "rules": [
+        "LLM001",
+        "LLM004"
+      ],
+      "n_findings": 3
+    },
+    {
+      "repo": "EmbeddedLLM/JamAIBase",
+      "rules": [],
+      "n_findings": 0
+    }
+  ]
+}
